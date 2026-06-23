@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg
+*.egg-info/
+dist/
+build/
+*.so
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Environment
+venv/
+env/
+.env
+.venv
+ENV/
+
+# OS
+.DS_Store
+Thumbs.db
+*.swp
+
+# Data (never commit large datasets to git)
+data/raw/*.csv
+data/processed/*.csv
+
+# IDE
+.vscode/
+.idea/
+*.iml
+
+# Reports (optional – keep or exclude)
+# reports/figures/*.png
